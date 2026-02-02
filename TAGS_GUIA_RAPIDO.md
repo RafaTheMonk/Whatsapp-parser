@@ -1,5 +1,7 @@
 # Guia Rapido de Tags - WhatsApp Parser
 
+> **Criado por Rafael Brito** | [@RafaTheMonk](https://github.com/RafaTheMonk)
+
 Cole este guia no seu WhatsApp para referencia rapida!
 Use as tags no **INICIO** da mensagem.
 

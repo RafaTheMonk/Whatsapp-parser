@@ -3,6 +3,11 @@
 WhatsApp Self-Chat Parser
 Analisa conversas do WhatsApp consigo mesmo usando tags padronizadas.
 
+Author: Rafael Brito (@RafaTheMonk)
+GitHub: https://github.com/RafaTheMonk/Whatsapp-parser
+License: MIT
+Version: 1.0.0
+
 Uso:
     python parser.py <arquivo_chat.txt> [--output json|csv|md] [--lang pt|en]
 """

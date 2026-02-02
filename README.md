@@ -1,5 +1,7 @@
 # WhatsApp Self-Chat Parser
 
+> **Criado por Rafael Brito** | [@RafaTheMonk](https://github.com/RafaTheMonk)
+
 Sistema para organizar anotacoes feitas na conversa do WhatsApp consigo mesmo usando **tags padronizadas**.
 
 ## Como Funciona
@@ -316,10 +318,22 @@ MIT License - Use como quiser!
 
 ## Contribuicoes
 
-PRs sao bem-vindos! Ideias para melhorar:
+PRs sao bem-vindos! Veja [CONTRIBUTING.md](CONTRIBUTING.md) para detalhes.
+
+Ideias para melhorar:
 
 - [ ] Suporte a mais idiomas
 - [ ] Deteccao de datas em lembretes
 - [ ] Integracao com Google Calendar
 - [ ] API REST para uso como servico
 - [ ] Interface web para upload
+
+---
+
+## Autor
+
+**Rafael Brito** - [@RafaTheMonk](https://github.com/RafaTheMonk)
+
+---
+
+*Se este projeto te ajudou, deixe uma ⭐ no repositorio!*
